@@ -69,7 +69,7 @@ export default function NavBar({ sectionRefs }) {
     }
   };
 
-  const menuItems = ["Home", "About", "Work", "Blog", "Contact",];
+  const menuItems = ["Home", "About", "Work",  "Contact",];
 
   return (
     <header

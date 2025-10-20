@@ -49,7 +49,7 @@ export default function Works({ forwardedRef }) {
             type="Frontend Development"
             year="2023"
             tools="Html • Css"
-            source="books name"
+            source="github.com "
           />
         </div>
 

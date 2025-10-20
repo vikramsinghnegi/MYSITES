@@ -18,7 +18,7 @@ export default function Role({ forwardedRef }) {
      
       
         <h1 className="text-heading-1 font-[anzo4] font-bold text-secondary-400  leading-[1.25em]  md:leading-[1.08em] p-0">
-        I create elevating digital xperiences that inspire and connect with people through development and design. <span className="  ">   <img  id="myImage" className="inline-block " src='https://static.wixstatic.com/media/f1c650_ed71078001ef401889b71537cca76dc4~mv2.png/v1/fill/w_89,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cssda-wotd-white.png'/></span>
+         I create elevating digital xperiences that inspire and connect with people through development and design. <span className="  ">   <img  id="myImage" className="inline-block " src='https://static.wixstatic.com/media/f1c650_ed71078001ef401889b71537cca76dc4~mv2.png/v1/fill/w_89,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cssda-wotd-white.png'/></span>
         
 
         </h1>

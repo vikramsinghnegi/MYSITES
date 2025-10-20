@@ -58,17 +58,17 @@ export default function About() {
             </h3>
             <p ref={body} className="translate-y-10  font-[gilroy] 
             text-body-1 2xl:text-4xl opacity-0">
-  Hi, I’m a frontend developer and UI/UX enthusiast from India. 👋
+  Hi, I’m a frontend developer and UI/UX enthusiast from India.
   <br /><br />
   I enjoy building clean, responsive, and easy-to-use websites using modern
   web technologies. My main focus is to create designs that look good and
   work smoothly for users.
   <br /><br />
   I’m always learning new tools and improving my skills to
-  build better and faster web experiences. 🌱
+  build better and faster web experiences.
   <br /><br />
   I’m excited to work on creative projects and grow as a developer with every
-  new challenge. 💻
+  new challenge.
 </p>
 
           </div>

@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="flex flex-col md:flex-row md:w-[62.5vw] lg:w-[57.5vw] justify-between items-center md:items-start mb-4 sm:mb-0">
         <div className="flex space-x-2 items-center mb-2 md:mb-0">
           <span>&copy;</span>
-          <span>2024</span>
+          <span>2025</span>
           <span className="font-extrabold uppercase">Vikram Singh</span>
         </div>
         <div>

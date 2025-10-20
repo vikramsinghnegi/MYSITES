@@ -21,7 +21,7 @@ export default function HeroSection() {
   transition={{ duration: 1 }}
   className="  absolute  font-[gilroy]  bottom-[10%] font-medium text-[16vw] text-center sm:text-[12vw] md:text-[13vw] leading-[0.7] tracking-tight w-full"
 >
-        vikram Singh*
+        Vikram Singh*
         
       </motion.h1>
       
@@ -78,7 +78,7 @@ export default function HeroSection() {
           transition: { duration: 4, repeat: Infinity, ease: "easeInOut" },
         }}
       >
-        →
+         →
       </motion.div>
 
      
